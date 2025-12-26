@@ -1,0 +1,4 @@
+# Requirements for Telegram Bot
+
+# For running the Telegram bot locally (optional)
+python-telegram-bot==20.0

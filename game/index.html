@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - Play & Win!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Tic Tac Toe ✨</h1>
+            <p class="subtitle">Play Against AI & Win Exclusive Discounts!</p>
+        </header>
+
+        <div class="game-info">
+            <div class="score">
+                <span>You: <strong id="playerScore">0</strong></span>
+                <span>Computer: <strong id="computerScore">0</strong></span>
+            </div>
+        </div>
+
+        <div class="game-board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <div id="gameStatus" class="game-status">Your Turn (X)</div>
+
+        <button id="resetBtn" class="btn-reset">New Game</button>
+
+        <!-- Win Modal -->
+        <div id="winModal" class="modal hidden">
+            <div class="modal-content win-content">
+                <h2>🎉 Congratulations! You Won! 🎉</h2>
+                <p>Here's your exclusive discount code:</p>
+                <div class="promo-code" id="promoCode">12345</div>
+                <p class="promo-text">Share this code to get your discount!</p>
+                <button class="btn-modal" onclick="playAgain()">Play Again</button>
+            </div>
+        </div>
+
+        <!-- Loss Modal -->
+        <div id="lossModal" class="modal hidden">
+            <div class="modal-content loss-content">
+                <h2>💔 Better Luck Next Time! 💔</h2>
+                <p>The computer won this round...</p>
+                <button class="btn-modal" onclick="playAgain()">Try Again</button>
+            </div>
+        </div>
+
+        <!-- Draw Modal -->
+        <div id="drawModal" class="modal hidden">
+            <div class="modal-content draw-content">
+                <h2>🤝 It's a Draw! 🤝</h2>
+                <p>Great effort! Want to try again?</p>
+                <button class="btn-modal" onclick="playAgain()">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
